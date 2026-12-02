@@ -44,7 +44,7 @@ function PublicationItem({
           rel="noopener noreferrer"
           className="teaser-image-wrap"
         >
-          <img src={teaserImage} alt="Teaser" className="teaser-image" />
+          <img src={teaserImage} alt={title} className="teaser-image" />
         </a>
       ) : showTeaserImage ? (
         <div className="teaser-image-wrap placeholder" />

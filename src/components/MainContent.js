@@ -6,6 +6,7 @@ import ProfileSection      from './ProfileSection';
 import InterestsEducation  from './InterestsEducation/InterestsEducation';
 import Skills              from './skills/Skills';
 import PublicationSection  from './publications/PublicationSection';
+import ReportSection       from './publications/ReportSection';
 import Experiences         from './experiences/Experiences';
 
 function MainContent() {
@@ -16,6 +17,7 @@ function MainContent() {
         <ProfileSection className="intro-section" />
         <InterestsEducation  className="info-section" />
         <PublicationSection  className="pubs-section"   />
+        <ReportSection />
         <Experiences         className="exp-section" />
         <Skills              className="skills-section" />
       </div>

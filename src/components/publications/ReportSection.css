@@ -1,0 +1,24 @@
+.reports-section .teaser-image-wrap {
+  flex: 0 0 auto;
+  width: 156px;
+  height: 220px;
+  aspect-ratio: auto;
+  margin-right: 24px;
+  border: 1px solid #e4e8ed;
+  border-radius: 4px;
+}
+
+.reports-section .publication-details {
+  margin-top: 0;
+  min-width: 0;
+}
+
+@media (max-width: 600px) {
+  .reports-section .teaser-image-wrap {
+    margin: 0 0 20px;
+  }
+
+  .reports-section .publication-details {
+    width: 100%;
+  }
+}

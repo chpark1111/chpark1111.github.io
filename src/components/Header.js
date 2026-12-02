@@ -9,7 +9,7 @@ function Header() {
   const smoothScrollTo = (id) => {
     const element = document.querySelector(id);
     if (element) {
-      const headerOffset = 80;
+      const headerOffset = document.querySelector('.header').getBoundingClientRect().height + 16;
       const elementPosition = element.getBoundingClientRect().top;
       const offsetPosition = elementPosition + window.scrollY - headerOffset;
 
@@ -32,6 +32,7 @@ function Header() {
       <div className="header-nav">
         <span onClick={() => smoothScrollTo('#introduction')}>Introduction</span>
         <span onClick={() => smoothScrollTo('#publications')}>Publications</span>
+        <span onClick={() => smoothScrollTo('#reports')}>Reports</span>
         <span onClick={() => smoothScrollTo('#experiences')}>Experiences</span>
         {<span onClick={() => smoothScrollTo('#skills')}>Skills</span>}
         <span onClick={() => window.open(resume, '_blank')}>CV</span>
