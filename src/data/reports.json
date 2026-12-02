@@ -1,8 +1,8 @@
 [
   {
     "showTeaserImage": true,
-    "teaserImage": "/assets/images/publications/ai-safety-level-labelling-cover.png",
-    "teaserLink": "/assets/pdf/ai-safety-level-labelling-report-2026.pdf#page=2",
+    "teaserImage": "/assets/images/publications/ai-safety-level-labelling-front-cover.png",
+    "teaserLink": "/assets/pdf/ai-safety-level-labelling-report-2026.pdf",
     "awardText": "",
     "title": "A Preliminary Study on Introducing an AI Safety Level Labelling System",
     "authors": "전우정, 박성필, 박태정, 김시현, 박정현, 박찬혁(Chanhyeok Park)",
@@ -12,7 +12,7 @@
         "label": "PDF · 75 MB",
         "style": "red",
         "icon": "/assets/icons/pdf.png",
-        "href": "/assets/pdf/ai-safety-level-labelling-report-2026.pdf#page=2"
+        "href": "/assets/pdf/ai-safety-level-labelling-report-2026.pdf"
       }
     ]
   },
